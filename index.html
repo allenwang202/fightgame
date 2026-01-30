@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>英雄的奇幻冒险</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <canvas id="gameCanvas"></canvas>
+        <div id="ui-layer">
+            <div id="player-stats">
+                <div class="stat-row">
+                    <span class="label">LVL:</span> <span id="level">1</span>
+                </div>
+                <div class="stat-row">
+                    <span class="label">HP:</span> 
+                    <div class="bar-container"><div id="hp-bar" class="bar"></div></div>
+                    <span id="hp-text">100/100</span>
+                </div>
+                <div class="stat-row">
+                    <span class="label">EXP:</span>
+                    <div class="bar-container"><div id="exp-bar" class="bar"></div></div>
+                </div>
+                 <div class="stat-row">
+                    <span class="label">GOLD:</span> <span id="gold">0</span>
+                </div>
+                 <div class="stat-row">
+                    <span class="label">ZONE:</span> <span id="zone">Forest</span>
+                </div>
+            </div>
+            <div id="message-area"></div>
+        </div>
+        <div id="start-screen">
+            <h1>英雄的奇幻冒险</h1>
+            <p>WASD / 箭头键 移动 | 鼠标左键 / 空格 攻击</p>
+            <button id="start-btn">开始冒险</button>
+        </div>
+        <div id="game-over-screen" class="hidden">
+            <h1>游戏结束</h1>
+            <p>你的旅程到此为止...</p>
+            <button id="restart-btn">重新挑战</button>
+        </div>
+    </div>
+    <script src="js/utils.js"></script>
+    <script src="js/ui.js"></script>
+    <script src="js/enemy.js"></script>
+    <script src="js/player.js"></script>
+    <script src="js/game.js"></script>
+</body>
+</html>
